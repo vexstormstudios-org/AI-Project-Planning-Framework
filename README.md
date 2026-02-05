@@ -1,4 +1,4 @@
-# Vexstorm Pattern Framework v2
+# Vexstorm Pattern Framework v4
 
 **AI Project Planning Framework — Complete Documentation**
 **©2026 Vexstorm Studios – All Rights Reserved**
