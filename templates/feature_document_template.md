@@ -5,6 +5,24 @@
 
 ---
 
+# ═══════════════════════════════════════════════════════════════
+# 🚨 PLANNING STATUS REMINDER
+# ═══════════════════════════════════════════════════════════════
+#
+# This is a PLANNING DOCUMENT. Creating this document is part of
+# the FEATURE_DOCUMENTS stage. Implementation is NOT yet authorized.
+#
+# After ALL feature documents for ALL phases are created:
+# → Next stage: PLAN_VALIDATION
+# → Only THEN: IMPLEMENTATION authorized
+#
+# You CANNOT implement code until ALL planning gates pass.
+# See PLANNING_GATES.md for stage definitions.
+#
+# ═══════════════════════════════════════════════════════════════
+
+---
+
 > **⚠️ CRITICAL FOR AI DEVELOPERS:**
 > Before implementing ANY code, you MUST read and understand:
 > - **`project_requirements.md`** — Authoritative requirements for project

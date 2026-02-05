@@ -47,16 +47,17 @@ This guide ensures that every project begins with a complete, well-structured pl
 
 ### Planning Outputs
 
-| Artifact | Description | Required |
-|----------|-------------|----------|
-| `project_requirements.md` | Complete requirements specification | ✓ YES |
-| `master_plan.md` | High-level project plan | ✓ YES |
-| Phase documents | One per phase (P1, P2, P3...) | ✓ YES |
-| Feature documents | Feature specifications | ✓ YES |
-| Task breakdowns | Detailed task definitions | ✓ YES |
-| `plan_index.md` | Complete plan hierarchy | ✓ YES |
-| `scope_tracker.md` | Initialized tracker | ✓ YES |
-| Context Management Plan | Session strategy | ✓ YES |
+| Artifact | Description | Required | Created At |
+|----------|-------------|----------|------------|
+| `project_requirements.md` | Complete requirements specification | ✓ YES | Gate 1 |
+| `master_plan.md` | High-level project plan | ✓ YES | Gate 2 |
+| `scope_tracker.md` | Initialized tracker with planning_status | ✓ YES | Gate 2 ⭐ |
+| `session_memory.md` | Session memory with planning_status | ✓ YES | Gate 2 ⭐ |
+| Phase documents | One per phase (P1, P2, P3...) | ✓ YES | Gate 3 |
+| Feature documents | Feature specifications | ✓ YES | Gate 4 |
+| Task breakdowns | Detailed task definitions | ✓ YES | Gate 4 |
+| `plan_index.md` | Complete plan hierarchy | ✓ YES | Gate 4 |
+| Context Management Plan | Session strategy | ✓ YES | Gate 2 |
 
 ### Required Guide Documents ⭐ NEW
 
@@ -122,6 +123,7 @@ Ask user during requirements: "Do you have existing guide documents, or shall I 
 ```markdown
 ## Gate 2 Checklist — Master Plan Complete
 
+### Master Plan Document
 - [ ] `master_plan.md` exists
 - [ ] Overview section completed
 - [ ] Primary objectives listed (from requirements)
@@ -132,6 +134,14 @@ Ask user during requirements: "Do you have existing guide documents, or shall I 
 - [ ] Risks and considerations noted
 - [ ] Context Management Plan included
 - [ ] Success criteria defined and measurable
+
+### Tracking Documents (Create NOW) ⭐ CRITICAL
+- [ ] `scope_tracker.md` created with planning_status block
+- [ ] `session_memory.md` created with planning_status block
+
+> **⚠️ IMPORTANT**: scope_tracker.md and session_memory.md MUST be created
+> during Gate 2, NOT later. Both must include the planning_status YAML block
+> showing current_stage: MASTER_PLAN and implementation_authorized: false.
 
 **Gate 2 Result**: [ ] PASS  [ ] FAIL — Issues: ________________
 ```
@@ -242,6 +252,7 @@ After Gate 3 passes, perform gap check on EACH phase document individually:
 ### Completeness Validation
 - [ ] `plan_index.md` lists every Plan ID
 - [ ] `scope_tracker.md` has entry for every Plan ID
+- [ ] `session_memory.md` exists and is initialized ⭐
 - [ ] Every requirement traces to at least one Task
 - [ ] No requirements were dropped or deferred without approval
 
@@ -860,11 +871,12 @@ Before declaring planning complete:
 ### Required Documents
 - [ ] `project_requirements.md` — Complete, Gate 1 passed
 - [ ] `master_plan.md` — Complete, Gate 2 passed
+- [ ] `scope_tracker.md` — Created at Gate 2, all entries initialized ⭐
+- [ ] `session_memory.md` — Created at Gate 2, planning_status set ⭐
 - [ ] Phase documents — All exist, Gate 3 passed
 - [ ] Feature documents — All exist with acceptance criteria
 - [ ] Task breakdowns — All exist with acceptance criteria
 - [ ] `plan_index.md` — All Plan IDs listed
-- [ ] `scope_tracker.md` — All entries initialized
 - [ ] Context Management Plan — In master_plan.md
 - [ ] Planning Validation Report — Gate 4 passed
 
@@ -888,9 +900,16 @@ Before declaring planning complete:
 | Field | Value |
 |-------|-------|
 | **Document** | master_plan_creation_guide.md |
-| **Version** | 4.0 |
-| **Date** | 2026-01-24 |
+| **Version** | 4.1 |
+| **Date** | 2026-02-04 |
 | **Framework** | Vexstorm Pattern Framework v2 |
+
+### v4.1 Changes
+- Added `session_memory.md` to Gate 2 checklist (must be created with master_plan.md)
+- Added `session_memory.md` to Gate 4 completeness validation
+- Added `session_memory.md` to Planning Artifacts Checklist
+- Added "Created At" column to Planning Outputs table
+- Clarified that scope_tracker.md and session_memory.md are created at Gate 2
 
 ---
 

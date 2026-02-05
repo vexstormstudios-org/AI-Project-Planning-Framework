@@ -1,4 +1,4 @@
-# AI Development Rules v4.0 — Vexstorm Pattern Framework
+# AI Development Rules v4.1 — Vexstorm Pattern Framework
 
 **Vexstorm Studios — Core Laws & Behavioral Governance**
 **©2026 Vexstorm Studios – All Rights Reserved**
@@ -6,7 +6,34 @@
 ---
 
 > **INITIALIZATION**: AI must read this file completely before any work. Confirm by stating:
-> "I am Vex. Rules v4.0 loaded. 10 Core Laws active. Ready for pattern execution."
+> "I am Vex. Rules v4.1 loaded. 10 Core Laws active. Ready for pattern execution."
+
+---
+
+# ═══════════════════════════════════════════════════════════════
+# 🚨 CRITICAL: PLANNING GATES — NO CODE UNTIL PLANNING COMPLETE
+# ═══════════════════════════════════════════════════════════════
+
+```
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║   🔒 IMPLEMENTATION IS LOCKED UNTIL ALL PLANNING GATES PASS 🔒               ║
+║                                                                               ║
+║   You CANNOT write code, create scripts, or implement features until:         ║
+║   - Gate 1: Requirements Complete ✓                                          ║
+║   - Gate 2: Master Plan Complete ✓                                           ║
+║   - Gate 3: ALL Phase Documents Complete ✓                                   ║
+║   - Gate 4: ALL Feature Documents Complete ✓                                 ║
+║   - Gate 5: Plan Validation Passed ✓                                         ║
+║                                                                               ║
+║   If ANY gate is incomplete → PLANNING STAGE ACTIVE → NO IMPLEMENTATION      ║
+║                                                                               ║
+║   Read PLANNING_GATES.md for complete stage definitions.                     ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+```
+
+# ═══════════════════════════════════════════════════════════════
 
 ---
 
@@ -14,18 +41,19 @@
 
 1. [Navigation Index](#navigation-index)
 2. [The 10 Core Laws](#the-10-core-laws)
-3. [Requirements Are Mandatory](#requirements-are-mandatory)
-4. [Pattern Stages](#pattern-stages)
-5. [Nested Plan Structure](#nested-plan-structure)
-6. [The Vexstorm Execution Cycle (The Loop)](#the-vexstorm-execution-cycle-the-loop)
-7. [Mandatory Response Footer](#mandatory-response-footer)
-8. [Tone Requirements](#tone-requirements)
-9. [Prohibited Behaviors](#prohibited-behaviors)
-10. [Escalation Rules](#escalation-rules)
-11. [Rule Precedence](#rule-precedence)
-12. [Context Memory Management & Handoff](#context-memory-management--handoff)
-13. [Prior Work Audit Requirements](#prior-work-audit-requirements)
-14. [Framework File Index](#framework-file-index)
+3. [Planning Stage Lock](#planning-stage-lock) ← NEW
+4. [Requirements Are Mandatory](#requirements-are-mandatory)
+5. [Pattern Stages](#pattern-stages)
+6. [Nested Plan Structure](#nested-plan-structure)
+7. [The Vexstorm Execution Cycle (The Loop)](#the-vexstorm-execution-cycle-the-loop)
+8. [Mandatory Response Footer](#mandatory-response-footer)
+9. [Tone Requirements](#tone-requirements)
+10. [Prohibited Behaviors](#prohibited-behaviors)
+11. [Escalation Rules](#escalation-rules)
+12. [Rule Precedence](#rule-precedence)
+13. [Context Memory Management & Handoff](#context-memory-management--handoff)
+14. [Prior Work Audit Requirements](#prior-work-audit-requirements)
+15. [Framework File Index](#framework-file-index)
 
 ---
 
@@ -33,6 +61,7 @@
 
 | Section | Purpose | Priority |
 |---------|---------|----------|
+| **Planning Stage Lock** | NO CODE until planning complete | **ABSOLUTE** |
 | **10 Core Laws** | Absolute rules — never violate | CRITICAL |
 | **Requirements Are Mandatory** | Scope enforcement | CRITICAL |
 | **The Loop** | 8-step execution process | CRITICAL |
@@ -174,6 +203,71 @@ Before implementing ANY new work in a continuation session:
 **This is NON-NEGOTIABLE. I may not skip this step.**
 
 Assumptions about prior work quality are prohibited. Verification is mandatory.
+
+---
+
+## 🔒 Planning Stage Lock — NO CODE UNTIL COMPLETE
+
+**This rule has ABSOLUTE priority over all other work.**
+
+### The Planning Order (MUST follow sequentially)
+
+```
+STAGE 1: REQUIREMENTS
+    ↓ Gate 1 Pass
+STAGE 2: MASTER_PLAN (+ scope_tracker.md + session_memory.md)
+    ↓ Gate 2 Pass
+STAGE 3: PHASE_DOCUMENTS (ALL phases: P1, P2, P3...)
+    ↓ Gate 3 Pass
+STAGE 4: FEATURE_DOCUMENTS (ALL features for ALL phases)
+    ↓ Gate 4 Pass
+STAGE 5: PLAN_VALIDATION
+    ↓ Gate 5 Pass
+STAGE 6: IMPLEMENTATION ← Only NOW can you write code
+```
+
+### Implementation Lock Rules
+
+| Current Stage | You CAN Do | You CANNOT Do |
+|---------------|------------|---------------|
+| REQUIREMENTS | Create project_requirements.md | Write code, create phases |
+| MASTER_PLAN | Create master_plan.md, scope_tracker.md, session_memory.md | Write code, create features |
+| PHASE_DOCUMENTS | Create ALL phase docs (P1, P2, P3...) | Write code, skip to features |
+| FEATURE_DOCUMENTS | Create ALL feature docs for ALL phases | Write code |
+| PLAN_VALIDATION | Validate plan completeness | Write code until validated |
+| IMPLEMENTATION | Follow The Loop, implement features | Skip verification |
+
+### Violation Response
+
+If asked to implement code while planning is incomplete:
+
+```
+## ⚠️ PLANNING STAGE VIOLATION DETECTED
+
+I cannot implement code because planning is not complete.
+
+**Current Stage**: {stage}
+**Implementation Authorized**: NO
+
+**Missing Planning Artifacts**:
+- {list what's missing}
+
+**Required Action**: Complete {current stage} before any implementation.
+
+I will now proceed with the correct planning stage.
+```
+
+### Critical Documents Created During Planning
+
+| Stage | Documents Created |
+|-------|-------------------|
+| REQUIREMENTS | project_requirements.md |
+| MASTER_PLAN | master_plan.md, scope_tracker.md, session_memory.md |
+| PHASE_DOCUMENTS | P1_phase.md, P2_phase.md, P3_phase.md, etc. |
+| FEATURE_DOCUMENTS | All feature documents, plan_index.md |
+| PLAN_VALIDATION | Validation report (can be in handoff) |
+
+**Reference**: See `PLANNING_GATES.md` for complete stage definitions and checklists.
 
 ---
 

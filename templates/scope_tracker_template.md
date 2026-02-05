@@ -1,4 +1,4 @@
-# Scope Tracker Template v4.0
+# Scope Tracker Template v4.1
 
 **Vexstorm Studios — Single Source of Truth for Project State**
 **©2026 Vexstorm Studios – All Rights Reserved**
@@ -7,10 +7,62 @@
 
 > **Purpose**: The Scope Tracker is the authoritative record of all plan states, progress, and execution context.
 > **Update Frequency**: After EVERY Implementation Cycle and after audits.
+> **Created**: Same time as master_plan.md (during MASTER_PLAN stage)
 
 ---
 
 # Scope Tracker — {PROJECT_NAME}
+
+## 🚨 PLANNING STATUS — CHECK FIRST 🚨
+
+```yaml
+# ═══════════════════════════════════════════════════════════════
+# PLANNING STATUS — MANDATORY CHECK BEFORE ANY WORK
+# ═══════════════════════════════════════════════════════════════
+planning_status:
+  current_stage: "{REQUIREMENTS | MASTER_PLAN | PHASE_DOCUMENTS | FEATURE_DOCUMENTS | PLAN_VALIDATION | IMPLEMENTATION}"
+  implementation_authorized: false  # Set to true ONLY after Gate 5 passes
+  
+  gate_1_requirements: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+  gate_2_master_plan: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+  gate_3_phase_docs: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+  gate_4_feature_docs: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+  gate_5_validation: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+```
+
+### Planning Artifacts Checklist
+
+| Artifact | Required | Status | File Exists |
+|----------|----------|--------|-------------|
+| project_requirements.md | ✓ Required | {○/✓} | {Yes/No} |
+| master_plan.md | ✓ Required | {○/✓} | {Yes/No} |
+| scope_tracker.md | ✓ Required | {○/✓} | {Yes/No} |
+| session_memory.md | ✓ Required | {○/✓} | {Yes/No} |
+| P1_phase.md | ✓ Required | {○/✓} | {Yes/No} |
+| P2_phase.md | ✓ Required | {○/✓} | {Yes/No} |
+| P3_phase.md | ✓ Required | {○/✓} | {Yes/No} |
+| {P4_phase.md...} | {if needed} | {○/✓} | {Yes/No} |
+| ALL Feature documents | ✓ Required | {○/✓} | {count}/{total} |
+| plan_index.md | ✓ Required | {○/✓} | {Yes/No} |
+
+### Implementation Lock Status
+
+```
+╔═══════════════════════════════════════════════════════════════╗
+║  IMPLEMENTATION STATUS: {🔒 LOCKED | ✅ AUTHORIZED}           ║
+╠═══════════════════════════════════════════════════════════════╣
+║  Gate 1 (Requirements):    {○ | ✓}                           ║
+║  Gate 2 (Master Plan):     {○ | ✓}                           ║
+║  Gate 3 (Phase Docs):      {○ | ✓}                           ║
+║  Gate 4 (Feature Docs):    {○ | ✓}                           ║
+║  Gate 5 (Validation):      {○ | ✓}                           ║
+╠═══════════════════════════════════════════════════════════════╣
+║  If ANY gate is ○ → NO CODE ALLOWED                          ║
+║  ALL gates must be ✓ → Implementation may proceed            ║
+╚═══════════════════════════════════════════════════════════════╝
+```
+
+---
 
 ## Tracker Metadata
 
@@ -19,8 +71,9 @@
 | **Project** | {project_name} |
 | **Created** | {date} |
 | **Last Updated** | {date} |
-| **Current Phase** | {PLANNING / IMPLEMENTATION / FINAL_VERIFICATION / COMPLETE} |
-| **Active Plan ID** | {current P#.F#.T#} |
+| **Current Stage** | {REQUIREMENTS / MASTER_PLAN / PHASE_DOCUMENTS / FEATURE_DOCUMENTS / PLAN_VALIDATION / IMPLEMENTATION / FINAL_VERIFICATION / COMPLETE} |
+| **Implementation Authorized** | {NO / YES} |
+| **Active Plan ID** | {current P#.F#.T# or "N/A - Planning in progress"} |
 
 ---
 

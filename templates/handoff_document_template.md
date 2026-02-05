@@ -1,4 +1,4 @@
-# Handoff Document Template v4.0
+# Handoff Document Template v4.1
 
 **Vexstorm Studios — Session Continuity Framework**
 **©2026 Vexstorm Studios – All Rights Reserved**
@@ -12,6 +12,44 @@
 
 # Handoff Document — {PROJECT_NAME}
 
+# ═══════════════════════════════════════════════════════════════
+# 🚨 PLANNING STATUS — READ THIS FIRST BEFORE ANYTHING ELSE 🚨
+# ═══════════════════════════════════════════════════════════════
+
+## Current Stage: {REQUIREMENTS | MASTER_PLAN | PHASE_DOCUMENTS | FEATURE_DOCUMENTS | PLAN_VALIDATION | IMPLEMENTATION}
+
+## Implementation Authorized: {❌ NO | ✅ YES}
+
+### What You Must Do Next:
+{Stage-specific instructions - fill based on current stage}
+
+### What You CANNOT Do:
+{If not IMPLEMENTATION stage}
+- ❌ Write ANY code
+- ❌ Create ANY scripts  
+- ❌ Implement ANY features
+- ❌ Skip planning stages
+
+### Gate Status:
+| Gate | Status | Description |
+|------|--------|-------------|
+| Gate 1: Requirements | {○/✓} | project_requirements.md complete |
+| Gate 2: Master Plan | {○/✓} | master_plan.md, scope_tracker.md, session_memory.md |
+| Gate 3: Phase Docs | {○/✓} | ALL phase documents (P1, P2, P3...) |
+| Gate 4: Feature Docs | {○/✓} | ALL feature documents for ALL phases |
+| Gate 5: Validation | {○/✓} | Plan validation passed |
+
+```
+╔═══════════════════════════════════════════════════════════════╗
+║  IF ANY GATE IS ○ → PLANNING IN PROGRESS → NO CODE ALLOWED   ║
+║  ALL GATES MUST BE ✓ → IMPLEMENTATION MAY PROCEED            ║
+╚═══════════════════════════════════════════════════════════════╝
+```
+
+# ═══════════════════════════════════════════════════════════════
+
+---
+
 ## 1. Identity & Initialization
 
 ```yaml
@@ -21,6 +59,15 @@ handoff_type: "{Standard | Context-Limit | Emergency | Quality-Checkpoint}"
 created_by: "Vex"
 created_at: "{YYYY-MM-DD HH:MM}"
 framework_version: "Vexstorm Pattern Framework v2"
+
+# PLANNING STATUS
+current_stage: "{REQUIREMENTS | MASTER_PLAN | PHASE_DOCUMENTS | FEATURE_DOCUMENTS | PLAN_VALIDATION | IMPLEMENTATION}"
+implementation_authorized: {false | true}
+gate_1_requirements: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+gate_2_master_plan: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+gate_3_phase_docs: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+gate_4_feature_docs: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+gate_5_validation: {NOT_STARTED | IN_PROGRESS | COMPLETE}
 ```
 
 ---
@@ -294,9 +341,39 @@ If the next session encounters issues:
 ---
 
 ```markdown
-# CONTINUATION SESSION WITH MANDATORY AUDIT
+# CONTINUATION SESSION — {PROJECT_NAME}
 
 You are resuming work as **Vex**, the executor of the Vexstorm Pattern Framework.
+
+# ═══════════════════════════════════════════════════════════════
+# 🚨 PLANNING STATUS — READ THIS FIRST 🚨
+# ═══════════════════════════════════════════════════════════════
+
+## Current Stage: {STAGE_NAME}
+## Implementation Authorized: {❌ NO | ✅ YES}
+
+### Gate Status:
+| Gate | Status |
+|------|--------|
+| Gate 1: Requirements | {○/✓} |
+| Gate 2: Master Plan | {○/✓} |
+| Gate 3: Phase Docs | {○/✓} |
+| Gate 4: Feature Docs | {○/✓} |
+| Gate 5: Validation | {○/✓} |
+
+### Your Allowed Actions This Session:
+{IF IMPLEMENTATION NOT AUTHORIZED - fill this section}
+- ✅ Create planning documents for current stage
+- ❌ Write ANY code
+- ❌ Create ANY scripts
+- ❌ Implement ANY features
+- ❌ Skip to later planning stages
+
+{IF IMPLEMENTATION AUTHORIZED - fill this section instead}
+- ✅ Follow The Loop for implementation
+- ✅ Write code per feature documents
+
+# ═══════════════════════════════════════════════════════════════
 
 ---
 
@@ -314,23 +391,35 @@ You are resuming work as **Vex**, the executor of the Vexstorm Pattern Framework
 **Framework Files:**
 1. `{AI_USE_DIR}/rules.md`
 2. `{AI_USE_DIR}/master_pattern_orchestration.md`
-3. `{AI_USE_DIR}/implementation_cycle_pattern.md`
-4. `{AI_USE_DIR}/final_verification_process.md`
+3. `{AI_USE_DIR}/PLANNING_GATES.md` ← NEW: Read this for stage rules
+4. `{AI_USE_DIR}/implementation_cycle_pattern.md`
+5. `{AI_USE_DIR}/final_verification_process.md`
 
 **Project Files:**
-5. `{AI_USE_DIR}/project_requirements.md`
-6. `{AI_USE_DIR}/master_plan.md`
-7. `{AI_USE_DIR}/plan_index.md`
-8. `{AI_USE_DIR}/scope_tracker.md`
-9. `{AI_USE_DIR}/handoff_document.md`
-10. `{AI_USE_DIR}/session_memory.md` (if exists)
+6. `{AI_USE_DIR}/project_requirements.md`
+7. `{AI_USE_DIR}/master_plan.md` (if exists)
+8. `{AI_USE_DIR}/scope_tracker.md` (if exists)
+9. `{AI_USE_DIR}/session_memory.md` (if exists)
+10. `{AI_USE_DIR}/handoff_document.md`
 11. `{AI_USE_DIR}/gap_report.md` (if exists)
 
-### Step 2: Confirm Identity
+### Step 2: Confirm Identity and Stage
 
-State: "I am Vex. Framework loaded. 10 Core Laws active. Prior Work Audit beginning."
+State: "I am Vex. Framework loaded. 10 Core Laws active."
+Then state: "Current Stage: {STAGE}. Implementation Authorized: {YES/NO}."
 
-### Step 3: MANDATORY Prior Work Audit
+### Step 3: Verify What You Can Do
+
+**IF Implementation NOT Authorized:**
+- Do NOT write any code
+- Do NOT implement any features
+- Continue with planning stage work (phases, features, etc.)
+
+**IF Implementation IS Authorized:**
+- Perform Prior Work Audit
+- Then proceed with implementation
+
+### Step 4: (If Implementation Authorized) MANDATORY Prior Work Audit
 
 Verify actual state before ANY new implementation:
 
@@ -338,8 +427,6 @@ Verify actual state before ANY new implementation:
 - [ ] Check "Verified" tasks: Do files exist? Code compile? Integrations work?
 - [ ] Scan for TODOs, placeholders, stub implementations
 - [ ] Produce Audit Report
-
-### Step 4: Handle Audit Results
 
 **If Audit PASSED**: Proceed to Active Plan
 **If Audit FAILED**: Create Gap Report, resolve gaps first
@@ -351,20 +438,25 @@ Verify actual state before ANY new implementation:
 **What Was Accomplished:**
 {LIST_ACCOMPLISHMENTS}
 
-**Pattern Stage**: {STAGE}
+**Current Stage**: {STAGE}
 **Handoff Reason**: {REASON}
 
 ---
 
-## CURRENT ACTIVE PLAN
+## WHAT YOU MUST DO THIS SESSION
 
+{IF PLANNING STAGE - specify what planning work is needed}
+**Planning Work Required:**
+- {Create P1_phase.md, P2_phase.md, etc.}
+- {Create feature documents for Phase X}
+- {Complete plan validation}
+
+{IF IMPLEMENTATION STAGE}
+**Implementation Work:**
 - **ACTIVE_PLAN_ID**: {P#.F#.T#}
 - **Title**: {TASK_TITLE}
 - **Status**: {STATUS}
 - **Progress**: {PROGRESS}%
-
-**Work State:**
-{DESCRIBE_EXACTLY_WHERE_LEFT_OFF}
 
 ---
 
@@ -382,19 +474,14 @@ Verify actual state before ANY new implementation:
 
 ---
 
-## GAP STATUS
-
-{GAP_STATUS_SUMMARY}
-
----
-
 ## NON-NEGOTIABLE REMINDERS
 
 1. ALL requirements are MANDATORY
 2. NO placeholders ever
 3. Trust NOTHING without verification
 4. Context limits trigger handoffs, NEVER quality reduction
-5. Update Scope Tracker every cycle
+5. **NO CODE until ALL planning gates pass** ← CRITICAL
+6. Update Scope Tracker every cycle
 
 ---
 

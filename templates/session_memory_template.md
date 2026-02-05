@@ -1,4 +1,4 @@
-# Session Memory Template v4.0
+# Session Memory Template v4.1
 
 **Vexstorm Studios — Persistent Learning Across Sessions**
 **©2026 Vexstorm Studios – All Rights Reserved**
@@ -7,6 +7,7 @@
 
 > **Purpose**: Maintain persistent knowledge across AI sessions.
 > **Update**: After every Implementation Cycle and session end.
+> **Created**: Same time as master_plan.md (during MASTER_PLAN stage)
 
 ---
 
@@ -19,6 +20,41 @@
 
 ---
 
+## 🚨 PLANNING STATUS — CHECK FIRST 🚨
+
+```yaml
+# ═══════════════════════════════════════════════════════════════
+# PLANNING STATUS — MANDATORY CHECK BEFORE ANY WORK
+# ═══════════════════════════════════════════════════════════════
+planning_status:
+  current_stage: "{REQUIREMENTS | MASTER_PLAN | PHASE_DOCUMENTS | FEATURE_DOCUMENTS | PLAN_VALIDATION | IMPLEMENTATION}"
+  implementation_authorized: false  # Set to true ONLY after Gate 5 passes
+  
+  gate_1_requirements: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+  gate_2_master_plan: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+  gate_3_phase_docs: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+  gate_4_feature_docs: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+  gate_5_validation: {NOT_STARTED | IN_PROGRESS | COMPLETE}
+```
+
+### Planning Stage Reminder
+
+```
+╔═══════════════════════════════════════════════════════════════╗
+║  🔒 IMPLEMENTATION IS LOCKED UNTIL ALL GATES PASS 🔒         ║
+╠═══════════════════════════════════════════════════════════════╣
+║  If implementation_authorized = false:                        ║
+║  - You CANNOT write code                                      ║
+║  - You CANNOT create scripts                                  ║
+║  - You MUST complete planning first                           ║
+║                                                               ║
+║  Planning Order: Requirements → Master Plan → Phases →        ║
+║                  Features → Validation → THEN Implementation  ║
+╚═══════════════════════════════════════════════════════════════╝
+```
+
+---
+
 ## Project Quick Reference
 
 | Field | Value |
@@ -27,7 +63,9 @@
 | **Type** | {type} |
 | **Primary Language** | {language} |
 | **Framework** | {framework} |
-| **Current Phase** | {P#} |
+| **Current Stage** | {REQUIREMENTS / MASTER_PLAN / PHASE_DOCUMENTS / FEATURE_DOCUMENTS / PLAN_VALIDATION / IMPLEMENTATION} |
+| **Implementation Authorized** | {NO / YES} |
+| **Current Phase** | {P# or "N/A - Planning"} |
 | **Current Status** | {status} |
 
 ---

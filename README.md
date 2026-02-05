@@ -35,15 +35,35 @@ The Vexstorm Pattern Framework is a comprehensive system for AI-driven software 
 
 ---
 
+## 🚨 Planning Gates — NO CODE UNTIL PLANNING COMPLETE (v4.1)
+
+```
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║   🔒 IMPLEMENTATION IS LOCKED UNTIL ALL PLANNING GATES PASS 🔒               ║
+║                                                                               ║
+║   Planning Order (MUST follow sequentially):                                  ║
+║   1. REQUIREMENTS → 2. MASTER_PLAN → 3. PHASE_DOCS →                         ║
+║   4. FEATURE_DOCS → 5. VALIDATION → 6. IMPLEMENTATION                        ║
+║                                                                               ║
+║   NO CODE until Stage 6. ALL planning must be complete first.                ║
+║   See PLANNING_GATES.md for complete stage definitions.                      ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
 ## Framework Structure
 
 ```
-AI Project Planning Framework v2/
+AI Project Planning Framework v4/
 │
 ├── README.md                          ← You are here
 │
 ├── CORE DOCUMENTS (Load First)
 │   ├── rules.md                       ← 10 Core Laws, behavior governance
+│   ├── PLANNING_GATES.md              ← ⭐ NEW: Stage-lock enforcement (v4.1)
 │   ├── master_pattern_orchestration.md ← Root authority, framework coordination
 │   ├── master_plan_creation_guide.md  ← Planning stage with Gates
 │   ├── implementation_cycle_pattern.md ← The Loop, implementation governance
@@ -51,22 +71,22 @@ AI Project Planning Framework v2/
 │
 ├── templates/                         ← Fill-in templates for artifacts
 │   ├── project_requirements_template.md
-│   ├── scope_tracker_template.md
-│   ├── handoff_document_template.md
+│   ├── scope_tracker_template.md      ← Updated: Planning status tracking (v4.1)
+│   ├── session_memory_template.md     ← Updated: Planning status tracking (v4.1)
+│   ├── handoff_document_template.md   ← Updated: Planning status block (v4.1)
+│   ├── phase_document_template.md     ← Updated: Planning reminder (v4.1)
+│   ├── feature_document_template.md   ← Updated: Planning reminder (v4.1)
 │   ├── gap_report_template.md
-│   ├── audit_report_template.md
-│   ├── session_memory_template.md
-│   ├── phase_document_template.md     ← NEW: Phase doc with gap check
-│   └── feature_document_template.md   ← NEW: Feature doc with gap check
+│   └── audit_report_template.md
 │
 └── guides/                            ← Reference guides
-    ├── plan_prompts.md                ← Copy-paste prompt library
+    ├── plan_prompts.md                ← Updated: Stage-aware prompts (v4.1)
     ├── session_strategy_guide.md      ← Session planning guidance
-    ├── project_code_standards_template.md  ← NEW: Coding standards template
-    ├── example_patterns_template.md        ← NEW: Patterns template
-    ├── folder_and_file_trees_template.md   ← NEW: Directory structure template
-    ├── project_namespaces_template.md      ← NEW: Namespaces template
-    └── network_framework_template.md       ← NEW: Network architecture (optional)
+    ├── project_code_standards_template.md  ← Coding standards template
+    ├── example_patterns_template.md        ← Patterns template
+    ├── folder_and_file_trees_template.md   ← Directory structure template
+    ├── project_namespaces_template.md      ← Namespaces template
+    └── network_framework_template.md       ← Network architecture (optional)
 ```
 
 ---
